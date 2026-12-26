@@ -1,0 +1,19 @@
+{
+  "name": "javajudge-local",
+  "version": "0.1.0",
+  "description": "Local, dependency-free Java test-case runner for learners and educators",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "javajudge": "./bin/javajudge.js"
+  },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/javajudge.js examples/cases.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
